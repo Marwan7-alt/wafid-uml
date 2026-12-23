@@ -1,0 +1,21 @@
+university,city,major,faculty,min_percent,housing_areas
+Cairo University,Giza,Medical,Faculty of Medicine,90,Bein El Sarayat;Dokki
+Cairo University,Giza,Engineering,Faculty of Engineering,85,Bein El Sarayat;Dokki
+Cairo University,Giza,Computer Science,Faculty of Computers and AI,80,Bein El Sarayat;Dokki
+Cairo University,Giza,Business,Faculty of Commerce,65,Bein El Sarayat;Dokki
+Ain Shams University,Cairo,Medical,Faculty of Medicine,89,Abbassia;Nasr City
+Ain Shams University,Cairo,Engineering,Faculty of Engineering,83,Abbassia;Nasr City
+Ain Shams University,Cairo,Computer Science,Faculty of Computer and Information Sciences,78,Abbassia;Nasr City
+Ain Shams University,Cairo,Business,Faculty of Business,64,Abbassia;Nasr City
+Alexandria University,Alexandria,Medical,Faculty of Medicine,88,Shatby;Smouha
+Alexandria University,Alexandria,Engineering,Faculty of Engineering,82,Shatby;Smouha
+Alexandria University,Alexandria,Computer Science,Faculty of Computers and Data Science,76,Shatby;Smouha
+Alexandria University,Alexandria,Business,Faculty of Business,62,Shatby;Smouha
+Mansoura University,Mansoura,Medical,Faculty of Medicine,87,Toriel;El Gamaa District
+Mansoura University,Mansoura,Engineering,Faculty of Engineering,80,Toriel;El Gamaa District
+Mansoura University,Mansoura,Computer Science,Faculty of Computers and Information,74,Toriel;El Gamaa District
+Mansoura University,Mansoura,Business,Faculty of Commerce,60,Toriel;El Gamaa District
+Assiut University,Assiut,Medical,Faculty of Medicine,85,University District;El Zahraa
+Assiut University,Assiut,Engineering,Faculty of Engineering,77,University District;El Zahraa
+Assiut University,Assiut,Computer Science,Faculty of Computers and Information,70,University District;El Zahraa
+Assiut University,Assiut,Business,Faculty of Commerce,58,University District;El Zahraa
